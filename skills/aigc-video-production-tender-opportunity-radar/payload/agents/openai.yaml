@@ -1,0 +1,19 @@
+display_name: "AIGC视频制作招投标商机雷达"
+display_name_en: "AIGC Video Production Tender Opportunity Radar"
+short_description: "发现AIGC视频制作招投标线索，核验交付内容与验收口径"
+description: "查询各级机关事业单位、国有企业、金融机构、医院、高校、媒体机构与互联网平台企业采购AIGC视频制作能力的招标、中标及采购意向公告，覆盖文生视频与图生视频平台、AI视频生成与智能剪辑系统、数字人播报与虚拟主播、智能配音与字幕生成、视频模板与批量生产、AIGC创作平台建设、宣传片与短视频制作服务、素材生成与云渲染、平台运营与运维；生成时长与分辨率、语种与配音要求、素材版权归属、交付格式与验收口径、部署形态与实施周期以公告及采购文件原文为准，不预设配置。默认全国近30个自然日第1页，分析默认近6个月有限样本。区分平台与工具建设、内容制作服务、运营与运维三类；传统实拍影视制作、广告投放代理、视频监控、内容安全审核、通用大模型平台、算力与硬件供货不自动纳入。不评价生成质量与模型排名，不索取未授权肖像与声音样本。关键词命中不等于确定商机或投标资格。"
+default_prompt: "使用 $aigc-video-production-tender-opportunity-radar 查找AIGC视频制作招投标商机，并依据公告核验生成时长与分辨率、语种与配音、素材版权归属、交付格式、部署形态、实施周期及验收标准。"
+examples_zh:
+  - "查全国近30天AIGC视频制作采购公告，先看第1页。"
+  - "核验这份招标是否明确写出生成时长与分辨率、语种与配音、素材版权归属、交付格式、部署形态、实施周期及验收标准。"
+  - "分析近6个月AIGC视频制作招投标公告的地区分布，区分平台与工具建设、内容制作服务、运营与运维，说明样本范围与限制。"
+examples_en:
+  - "Find AIGC video production procurement notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states video duration and resolution, languages and voiceover, asset rights, delivery formats, deployment form, timelines and acceptance criteria."
+  - "Analyze the regional distribution of AIGC video production tenders over the last six months, separating platform build, production services, and operations, and state the sample limits."
+interface:
+  display_name: "AIGC视频制作招投标商机雷达"
+  short_description: "发现AIGC视频制作招投标线索，核验交付内容与验收口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $aigc-video-production-tender-opportunity-radar 查找并核验AIGC视频制作招投标商机。"
